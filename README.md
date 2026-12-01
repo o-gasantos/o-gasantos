@@ -45,4 +45,3 @@ Aplicação de e-commerce desenvolvida com Next.js, com autenticação e integra
 ### Contato
 
 - [LinkedIn](https://www.linkedin.com/in/gabriel-santos-20b4b8197)
-- [GitHub](https://github.com/SEU-USUARIO)
