@@ -1,119 +1,148 @@
-# 👋 Olá, eu sou Gabriel Santos
+# \<p align="center">Gabriel Santos\</p>
 
-### Desenvolvedor Full Stack | Arquitetura de Software
+\<p align="center">   \<strong>Desenvolvedor Full Stack\</strong>\<br>   Arquitetura de Software · Aplicações Web · APIs \</p>
 
-Desenvolvedor desde 2022, formado em **Análise e Desenvolvimento de Sistemas pela UNICAMP**.
-
-Atuo no desenvolvimento e evolução de aplicações web e APIs, com foco em arquitetura de software, segurança, qualidade de código e soluções para problemas complexos de negócio.
-
-Tenho experiência com sistemas em produção, modelagem de dados, integrações e desenvolvimento de funcionalidades que exigem consistência e integridade das informações.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/gabriel-santos-20b4b8197](https://www.linkedin.com/in/gabriel-santos-20b4b8197)">     \<img src="[https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">   \</a>   \<a href="[https://anamila.vercel.app](https://anamila.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfólio-Anamila-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfólio-Anamila-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)">   \</a> \</p>
 
 ---
 
-## 💼 Experiência Profissional
+\<p align="center">   \<img src="[https://img.shields.io/badge/Experiência-Full%20Stack%20desde%202022-7C3AED?style=flat-square](https://img.shields.io/badge/Experiência-Full%20Stack%20desde%202022-7C3AED?style=flat-square)">   \<img src="[https://img.shields.io/badge/Formação-UNICAMP-2563EB?style=flat-square](https://img.shields.io/badge/Formação-UNICAMP-2563EB?style=flat-square)">   \<img src="[https://img.shields.io/badge/Atuação-Full%20Stack%20Pleno-059669?style=flat-square](https://img.shields.io/badge/Atuação-Full%20Stack%20Pleno-059669?style=flat-square)"> \</p>
 
-### Synvia
+## Sobre mim
 
-**Estagiário → Desenvolvedor Full Stack Júnior → Desenvolvedor Full Stack Pleno**
+Sou desenvolvedor Full Stack desde 2022, formado em **Análise e Desenvolvimento de Sistemas pela UNICAMP**.
 
-- Estágio: setembro/2022
-- Full Stack Júnior: abril/2024
-- Full Stack Pleno: fevereiro/2026
+Atualmente, atuo como Desenvolvedor Full Stack Pleno na Synvia, participando da evolução de sistemas e implementação de soluções que exigem qualidade, segurança e consistência de dados.
 
-Atuação no desenvolvimento e evolução de sistemas web, trabalhando com arquitetura backend, APIs, banco de dados e funcionalidades de negócio.
+Tenho experiência no desenvolvimento de aplicações web, APIs RESTful, arquitetura de software e bancos de dados relacionais.
 
-### ⭐ Contribuição em destaque
-#### Versionamento de estudos em sistema de Pesquisas Clínicas
-
-Estudos clínicos podem durar meses ou anos, exigindo que formulários e regras continuem evoluindo mesmo após o início da coleta de dados.
-
-Projetei e implementei um modelo de versionamento que permite a evolução dessas estruturas sem invalidar os dados já coletados pelos participantes.
-
-**Principais desafios e soluções:**
-
-- **Histórico íntegro:** cada participante continua respondendo aos formulários da versão à qual foi alocado, mesmo após a publicação de novas versões.
-- **Edição segura em produção:** pesquisadores podem editar formulários e regras em um rascunho da próxima versão, sem interferir na coleta em andamento.
-- **Configurações compartilhadas:** alertas, regras e relatórios continuam funcionando corretamente entre diferentes versões.
-- **Integridade das dependências:** alterações em itens propagam automaticamente suas dependências em cascata para o rascunho, preservando a consistência da estrutura.
-
-#### Engenharia & Desenvolvimento Assistido por IA
-
-Devido à complexidade e ao grande volume de alterações em código, utilizei **Spec-Driven Development (SDD)** com Claude Code e Obsidian para estruturar o desenvolvimento da funcionalidade.
-
-Transformei o cofre do Obsidian em uma base de conhecimento ativa, utilizando documentação, especificações e mapeamento dos módulos envolvidos.
-
-Essa abordagem foi especialmente útil para:
-
-- Mapear módulos e dependências antes da implementação.
-- Planejar alterações de grande escala com maior clareza.
-- Manter contexto técnico durante o desenvolvimento.
-- Apoiar a implementação consistente de mudanças complexas.
+```text
+Desenvolvimento       → Aplicações web e APIs
+Arquitetura           → Clean Architecture, SOLID
+Backend               → Node.js, NestJS, PostgreSQL
+Frontend              → React, Next.js, Angular
+Engenharia            → Docker, CI/CD, SDD
+```
 
 ---
 
-## 🚀 Projeto em Destaque
+## Experiência profissional
 
-### [Anamila Bijuterias](https://anamila.vercel.app)
+\<table>   \<tr>     \<td width="70%">       \<h3>Synvia\</h3>       \<strong>Desenvolvedor Full Stack Pleno\</strong>\<br>       \<sub>Setembro/2022 — Atualmente\</sub>     \</td>     \<td align="right">       \<img src="[https://img.shields.io/badge/Full%20Stack-7C3AED?style=for-the-badge](https://img.shields.io/badge/Full%20Stack-7C3AED?style=for-the-badge)">     \</td>   \</tr> \</table>
 
-E-commerce desenvolvido para um negócio real de bijuterias artesanais.
+\<p>   \<strong>Minha trajetória\</strong> \</p>
 
-[![Acessar Projeto](https://img.shields.io/badge/Acessar%20Projeto-Visitar%20Site-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://anamila.vercel.app)
+\<table>
+&#x20; \<tr>
+&#x20;   \<td>📍\</td>
+&#x20;   \<td>\<strong>Estágio\</strong>\</td>
+&#x20;   \<td>Set/2022\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>🚀\</td>
+&#x20;   \<td>\<strong>Full Stack Júnior\</strong>\</td>
+&#x20;   \<td>Abr/2024\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>⭐\</td>
+&#x20;   \<td>\<strong>Full Stack Pleno\</strong>\</td>
+&#x20;   \<td>Fev/2026\</td>
+&#x20; \</tr>
+\</table>
 
-**Principais funcionalidades**
-- Autenticação com Google OAuth
-- Integração de pagamentos com Mercado Pago
-- Catálogo de produtos e navegação por categorias
-- Interface responsiva para desktop e dispositivos móveis
-- Aplicação voltada para necessidades reais de um negócio
+### Case técnico em destaque
 
-**Tecnologias:** Next.js, React, TypeScript, Drizzle ORM e PostgreSQL
+#### Versionamento de estudos clínicos
+
+Projetei e implementei um modelo de versionamento para estruturas de estudos clínicos, permitindo que formulários e regras evoluam mesmo após o início da coleta de dados.
+
+\<details>
+&#x20; \<summary>\<strong>🔍 Conheça o desafio e a solução\</strong>\</summary>
+
+&#x20; \<br>
+
+**O desafio**
+
+Estudos clínicos podem durar meses ou anos. Durante esse período, pesquisadores precisam editar formulários e regras sem comprometer respostas já registradas pelos participantes.
+
+**A solução**
+
+Um modelo de versionamento que permite trabalhar em rascunhos de novas versões, preservando a integridade das informações existentes.
+
+**Principais resultados arquiteturais**
+
+- Histórico íntegro: participantes continuam vinculados à versão original.
+- Edição segura: alterações são realizadas em rascunhos, sem afetar a coleta em andamento.
+- Configurações compartilhadas: alertas, regras e relatórios funcionam entre versões.
+- Integridade de dependências: alterações propagam dependências em cascata automaticamente para o rascunho.
+
+\</details>
+
+### Engenharia & IA aplicada ao desenvolvimento
+
+Utilizei **Spec-Driven Development (SDD)** com Claude Code e Obsidian para estruturar a implementação da funcionalidade.
+
+Transformei o Obsidian em uma base de conhecimento ativa, apoiando o mapeamento de módulos, documentação de dependências e planejamento de alterações em larga escala.
 
 ---
 
-## 🛠️ Tecnologias & Competências
+## Projetos
 
-### Backend & Arquitetura
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-Desenvolvimento de APIs RESTful, modelagem de bancos de dados relacionais, autenticação, controle de acesso baseado em papéis (RBAC), segurança de aplicações e boas práticas como SOLID, Clean Code e Clean Architecture.
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-Desenvolvimento de interfaces responsivas, formulários dinâmicos, React Hook Form, validação de schemas com Zod e desenvolvimento com segurança de tipos.
-
-### DevOps & Ferramentas
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-Conhecimentos em Docker, Docker Compose, pipelines CI/CD, Git, metodologias ágeis como Kanban e desenvolvimento orientado por especificações (Spec-Driven Development).
-
-Utilizo ferramentas de IA, como Claude Code, para apoiar o processo de desenvolvimento, exploração de soluções e implementação de funcionalidades.
+\<table>   \<tr>     \<td width="100%">       \<h3>💎 Anamila Bijuterias\</h3>       \<p>         E-commerce desenvolvido para um negócio real de bijuterias artesanais.       \</p>       \<a href="[https://anamila.vercel.app](https://anamila.vercel.app)">         \<img src="[https://img.shields.io/badge/🌐%20Acessar%20Aplicação-8B5CF6?style=for-the-badge](https://img.shields.io/badge/🌐%20Acessar%20Aplicação-8B5CF6?style=for-the-badge)">       \</a>       \<br>\<br>       \<strong>Funcionalidades\</strong>       \<ul>         \<li>Autenticação com Google OAuth\</li>         \<li>Integração de pagamentos com Mercado Pago\</li>         \<li>Catálogo de produtos\</li>         \<li>Interface responsiva\</li>       \</ul>       \<strong>Stack\</strong>\<br>       \<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)">       \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)">       \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)">       \<img src="[https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square\&logo=drizzle\&logoColor=black)">       \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)">     \</td>   \</tr> \</table>
 
 ---
 
-## 🎓 Formação
+## Tecnologias
 
-**Universidade Estadual de Campinas — UNICAMP**
+\<p align="center">
+&#x20; \<strong>BACKEND\</strong>\<br>\<br>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,postgres,typescript](https://skillicons.dev/icons?i=nodejs,nestjs,postgres,typescript)">
+\</p>
 
-Análise e Desenvolvimento de Sistemas
+\<p align="center">
+&#x20; \<strong>FRONTEND\</strong>\<br>\<br>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,html,css)">
+\</p>
+
+\<p align="center">
+&#x20; \<strong>DEVOPS & FERRAMENTAS\</strong>\<br>\<br>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,githubactions](https://skillicons.dev/icons?i=docker,git,github,githubactions)">
+\</p>
+
+\<p align="center">
+&#x20; \<strong>CONHECIMENTOS\</strong>\<br>\<br>
+&#x20; APIs RESTful · PostgreSQL · Drizzle ORM · JWT · RBAC\<br>
+&#x20; SOLID · Clean Code · Clean Architecture\<br>
+&#x20; React Hook Form · Zod · Docker Compose · CI/CD\<br>
+&#x20; Kanban · Spec-Driven Development · Claude Code
+\</p>
 
 ---
 
-## 📫 Vamos nos conectar?
+## Formação
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santos-20b4b8197)
+\<p align="center">
+&#x20; \<strong>🎓 Universidade Estadual de Campinas — UNICAMP\</strong>\<br>
+&#x20; Análise e Desenvolvimento de Sistemas
+\</p>
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-Anamila-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://anamila.vercel.app)
+---
+
+## Vamos conversar?
+
+\<p align="center">
+&#x20; Estou aberto a conexões e oportunidades para desenvolver soluções de software.
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/gabriel-santos-20b4b8197](https://www.linkedin.com/in/gabriel-santos-20b4b8197)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Gabriel%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Gabriel%20Santos-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">
+&#x20; \</a>
+&#x20; \<a href="[https://anamila.vercel.app](https://anamila.vercel.app)">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-Anamila-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Website-Anamila-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)">
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Construindo software confiável, um commit de cada vez.\</sub>
+\</p>
