@@ -8,13 +8,6 @@ Tenho experiência tanto no desenvolvimento de interfaces quanto na construção
 
 ---
 
-### Sobre mim
-
-- Desenvolvimento de aplicações Full Stack com foco em soluções robustas e sustentáveis.
-- Experiência com arquitetura de software, APIs RESTful e bancos de dados relacionais.
-- Prática com princípios SOLID, Clean Code e organização de projetos.
-- Utilização de IA como ferramenta de apoio ao desenvolvimento, com foco em especificação, planejamento e produtividade.
-
 ### Tecnologias
 
 **Backend**  
@@ -46,15 +39,6 @@ Aplicação de e-commerce desenvolvida com Next.js, com autenticação e integra
 - Aplicação publicada e disponível online
 
 [Visitar projeto](https://anamila.vercel.app)
-
----
-
-### Experiência
-
-**Synvia**  
-Estágio → Desenvolvedor Full Stack Jr. → Desenvolvedor Full Stack Pleno
-
-Atuação no desenvolvimento e evolução de sistemas web, incluindo uma solução de versionamento de estudos clínicos, com recursos para preservar histórico, permitir edições seguras em produção e gerenciar configurações e dependências entre versões.
 
 ---
 
