@@ -1,8 +1,8 @@
 # 👋 Olá, eu sou Gabriel Santos
 
-### Desenvolvedor Full Stack | Arquitetura de Software | Aplicações Web
+### Desenvolvedor Full Stack | Arquitetura de Software
 
-Desenvolvedor Full Stack desde 2022, formado em **Análise e Desenvolvimento de Sistemas pela UNICAMP**.
+Desenvolvedor desde 2022, formado em **Análise e Desenvolvimento de Sistemas pela UNICAMP**.
 
 Atuo no desenvolvimento e evolução de aplicações web e APIs, com foco em arquitetura de software, segurança, qualidade de código e soluções para problemas complexos de negócio.
 
