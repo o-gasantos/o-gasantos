@@ -62,7 +62,3 @@ Atuação no desenvolvimento e evolução de sistemas web, incluindo uma soluç�
 
 - [LinkedIn](https://www.linkedin.com/in/gabriel-santos-20b4b8197)
 - [GitHub](https://github.com/SEU-USUARIO)
-
----
-
-*Construindo software com foco em qualidade, arquitetura e evolução contínua.*
